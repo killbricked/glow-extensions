@@ -1,0 +1,10 @@
+{
+    "BloxGlow":  {
+                     "version":  "2.8",
+                     "new":  "Popups when a friend starts playing, even with Roblox closed, and a heads-up when there is an update."
+                 },
+    "TubeGlow":  {
+                     "version":  "1.3",
+                     "new":  "Tells you when there is an update."
+                 }
+}
